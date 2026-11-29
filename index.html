@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mahadev Chasma Ghar | Eyeglasses, Sunglasses &amp; Eye Care</title>
+<meta name="description" content="Mahadev Chasma Ghar: frames, lenses, sunglasses and repairs. Call us or get directions on Google Maps.">
+<meta name="theme-color" content="#1d2a44">
+<style>
+:root{
+  --ink:#1d2a44; --ink-2:#4a5672; --paper:#fbf7ef; --card:#ffffff;
+  --accent:#d9831f; --accent-d:#a95f0b; --line:#e6dfd0; --ok:#1f7a4d;
+  --r:16px; --gut:16px;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#f1ebdd;--ink-2:#b9bfcc;--paper:#12182a;--card:#1b2338;--line:#2b3550;--accent:#f0a24a;--accent-d:#f6b565}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:17px/1.55 var(--sans);color:var(--ink);background:var(--paper);padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 var(--gut)}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,9vw,4rem)}
+h2{font-size:clamp(1.6rem,6vw,2.3rem);margin-bottom:.5rem}
+h3{font-size:1.2rem}
+section{padding:44px 0}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-d);font-weight:700;margin-bottom:10px}
+
+/* buttons: 48px+ touch targets */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn-primary{background:var(--accent);color:#1a1205}
+.btn-ghost{border-color:var(--ink);color:var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn svg{width:20px;height:20px;flex:none}
+
+header.top{padding:14px 0;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-family:var(--serif);font-weight:700;font-size:1.15rem;text-decoration:none}
+.brand small{display:block;font:600 .7rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+header.top .btn{min-height:44px;padding:0 16px;font-size:.92rem}
+.hide-sm{display:none}
+
+.hero{padding:36px 0 40px}
+.hero p.lead{font-size:1.15rem;color:var(--ink-2);margin:16px 0 24px;max-width:34ch}
+.hero .cta{display:flex;flex-direction:column;gap:12px}
+.glasses{margin-top:34px;width:100%;max-width:420px;color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;list-style:none;padding:0}
+.facts li{border:1px solid var(--line);background:var(--card);padding:6px 12px;border-radius:999px;font-size:.88rem}
+
+.grid{display:grid;gap:12px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.card p{color:var(--ink-2);margin-top:6px;font-size:.98rem}
+
+.visit{background:var(--ink);color:var(--paper)}
+@media (prefers-color-scheme:dark){.visit{background:#0b1020}}
+.visit .eyebrow{color:#f0a24a}
+.visit dl{margin-top:18px;display:grid;gap:16px}
+.visit dt{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.visit dd{font-size:1.1rem;margin-top:2px}
+.visit dd a{font-weight:700}
+.map{margin-top:24px;border-radius:var(--r);overflow:hidden;border:1px solid rgba(255,255,255,.15);background:#222}
+.map iframe{display:block;width:100%;height:320px;border:0}
+.visit .cta{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.visit .btn-ghost{border-color:var(--paper);color:var(--paper)}
+.hours{list-style:none;padding:0;display:grid;gap:6px}
+.hours li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed rgba(255,255,255,.2);padding-bottom:6px}
+
+footer{padding:28px 0;color:var(--ink-2);font-size:.9rem}
+
+/* sticky mobile action bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line)}
+.bar .btn{min-height:52px}
+
+@media (min-width:720px){
+  :root{--gut:28px}
+  body{padding-bottom:0}
+  .bar{display:none}
+  .hide-sm{display:inline-flex}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}
+  .hero .cta,.visit .cta{flex-direction:row}
+  .glasses{margin:0}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .visit .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:40px}
+  .map{margin-top:0}
+  .map iframe{height:100%;min-height:380px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Mahadev Chasma Ghar<small>Eyewear shop</small></a>
+    <a class="btn btn-primary" data-call href="#visit">Call</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Frames · Lenses · Sunglasses</p>
+        <h1>Glasses that fit your face and your budget.</h1>
+        <p class="lead">Walk in, try on, and walk out seeing clearly. Ask us about frames, lenses and quick repairs.</p>
+        <div class="cta">
+          <a class="btn btn-primary" data-call href="#visit">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            <span data-call-label>Call the shop</span>
+          </a>
+          <a class="btn btn-ghost" data-dir href="#visit">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            Get directions
+          </a>
+        </div>
+        <ul class="facts">
+          <li>Try before you buy</li>
+          <li>Repairs &amp; adjustments</li>
+          <li>हिंदी / English</li>
+        </ul>
+      </div>
+      <svg class="glasses" viewBox="0 0 320 130" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" aria-hidden="true">
+        <circle cx="85" cy="68" r="44"/><circle cx="235" cy="68" r="44"/>
+        <path d="M129 62c18-14 44-14 62 0M41 60 8 40M279 60l33-20"/>
+        <path d="M60 52c8-8 20-10 30-6" stroke="#d9831f"/>
+        <path d="M210 52c8-8 20-10 30-6" stroke="#d9831f"/>
+      </svg>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2>At the shop</h2>
+      <div class="grid">
+        <article class="card"><h3>Frames</h3><p>Metal, plastic and rimless frames for men, women and kids. Try as many as you like.</p></article>
+        <article class="card"><h3>Lenses</h3><p>Single vision, bifocal and progressive lenses, cut and fitted to your prescription.</p></article>
+        <article class="card"><h3>Sunglasses</h3><p>Everyday and driving sunglasses, including options with your power.</p></article>
+        <article class="card"><h3>Repairs</h3><p>Loose screws, bent frames, broken nose pads and lens replacement.</p></article>
+        <article class="card"><h3>Fitting</h3><p>We adjust the temples and nose pads so your glasses sit right and stay put.</p></article>
+        <article class="card"><h3>Ask first</h3><p>Not sure what you need? Call or drop in and we'll tell you honestly.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Visit us</p>
+        <h2>Find the shop</h2>
+        <dl>
+          <div><dt>Address</dt><dd data-address>See the exact location on the map</dd></div>
+          <div><dt>Phone</dt><dd data-phone-row>Tap Call to reach us</dd></div>
+          <div><dt>Hours</dt><dd><ul class="hours" data-hours><li>Please call to confirm timings</li></ul></dd></div>
+        </dl>
+        <div class="cta">
+          <a class="btn btn-primary" data-call href="#visit">Call now</a>
+          <a class="btn btn-ghost" data-dir href="#visit">Open in Google Maps</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Mahadev Chasma Ghar" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Mahadev+chasma+ghar&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr"></span> Mahadev Chasma Ghar. Prices and stock vary; ask in store.</div>
+</footer>
+
+<nav class="bar" aria-label="Quick actions">
+  <a class="btn btn-primary" data-call href="#visit">Call</a>
+  <a class="btn btn-ghost" data-dir href="#visit">Directions</a>
+</nav>
+
+<script>
+/* ==== EDIT THESE ====
+   Fill in the real details. Anything left empty falls back safely. */
+const SHOP = {
+  phone:   "",   // e.g. "+919876543210" (digits, with country code)
+  address: "",   // e.g. "Shop 4, Main Road, City 000000"
+  hours:   [],   // e.g. [["Mon–Sat","10:00 AM – 8:00 PM"],["Sun","11:00 AM – 2:00 PM"]]
+  // The Google listing you shared; used as the directions target
+  listing: "https://share.google/tlMTUXhCbZxnMMQdE",
+  mapQuery:"Mahadev chasma ghar"
+};
+
+(function(){
+  const digits = SHOP.phone.replace(/[^\d+]/g,"");
+  const dirUrl = SHOP.listing || ("https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(SHOP.mapQuery));
+
+  document.querySelectorAll("[data-call]").forEach(a=>{
+    if(digits){ a.href = "tel:"+digits; }
+    else { a.href = dirUrl; a.target = "_blank"; a.rel = "noopener"; }   // no number yet: open listing
+  });
+  document.querySelectorAll("[data-dir]").forEach(a=>{
+    a.href = dirUrl; a.target = "_blank"; a.rel = "noopener";
+  });
+  const lbl = document.querySelector("[data-call-label]");
+  if(lbl && digits) lbl.textContent = "Call " + SHOP.phone;
+
+  if(SHOP.address) document.querySelector("[data-address]").textContent = SHOP.address;
+  if(digits){
+    const row = document.querySelector("[data-phone-row]");
+    row.innerHTML = ""; const a = document.createElement("a");
+    a.href = "tel:"+digits; a.textContent = SHOP.phone; row.appendChild(a);
+  }
+  if(SHOP.hours.length){
+    const ul = document.querySelector("[data-hours]"); ul.innerHTML = "";
+    SHOP.hours.forEach(([d,t])=>{
+      const li = document.createElement("li");
+      const s1 = document.createElement("span"), s2 = document.createElement("span");
+      s1.textContent = d; s2.textContent = t; li.append(s1,s2); ul.appendChild(li);
+    });
+  }
+  document.getElementById("yr").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
