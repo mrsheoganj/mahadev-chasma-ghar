@@ -11,7 +11,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Optician","name":"Mahadev Chasma Ghar","telephone":"+919672537263",
 "address":{"@type":"PostalAddress","streetAddress":"Shop No. 4, Vrindavan Complex, Opposite Shilpa Medical, Near Swaminarayan Mandir, Mahavir Nagar, Hirawadi, Bapunagar","addressLocality":"Ahmedabad","addressRegion":"Gujarat","postalCode":"382345","addressCountry":"IN"},
-"openingHours":"Mo-Su 08:30-22:00","sameAs":["https://instagram.com/mahadev_optical_ahmedabad"]}
+"openingHours":"Mo-Su 08:30-22:00","sameAs":["https://www.instagram.com/mahadev_chasma_wala"]}
 </script>
 <style>
 :root{
@@ -125,9 +125,10 @@ footer{padding:26px 0;color:var(--ink-2);font-size:.9rem}
 footer .wrap{display:flex;flex-direction:column;gap:6px}
 
 /* mobile bar */
-.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:10px var(--gut) calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);animation:up .6s .4s both}
-.bar .btn{min-height:50px;padding:0 6px;font-size:.92rem;gap:6px}
-.bar .btn-primary::after{content:"";position:absolute;inset:-2px;border-radius:999px;border:2px solid var(--blue);animation:ring 2.2s infinite}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:8px 10px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);animation:up .6s .4s both}
+.bar .btn{flex-direction:column;min-height:56px;padding:6px 2px;font-size:.7rem;gap:3px;border-width:1.5px;border-radius:16px;font-weight:700}
+.bar .btn .ico{width:22px;height:22px}
+.bar .btn-primary::after{content:"";position:absolute;inset:-2px;border-radius:18px;border:2px solid var(--blue);animation:ring 2.2s infinite}
 
 /* reveal */
 .rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
@@ -298,6 +299,8 @@ footer .wrap{display:flex;flex-direction:column;gap:6px}
   <a class="btn btn-primary" data-call href="#visit"><svg class="ico"><use href="#i-phone"/></svg>Call</a>
   <a class="btn btn-ghost" data-wa href="#visit"><svg class="ico"><use href="#i-chat"/></svg>WhatsApp</a>
   <a class="btn btn-ghost" data-dir href="#visit"><svg class="ico"><use href="#i-pin"/></svg>Map</a>
+  <a class="btn btn-ghost" data-review href="#visit"><svg class="ico"><use href="#i-star"/></svg>Review</a>
+  <a class="btn btn-ghost" data-insta href="#visit"><svg class="ico"><use href="#i-insta"/></svg>Instagram</a>
 </nav>
 
 <script>
@@ -305,7 +308,7 @@ footer .wrap{display:flex;flex-direction:column;gap:6px}
 const SHOP = {
   phone:   "+91 96725 37263",
   whatsapp:"919672537263",
-  instagram:"mahadev_optical_ahmedabad",
+  instagram:"mahadev_chasma_wala",
   address: "Shop No. 4, Vrindavan Complex, Opposite Shilpa Medical, Near Swaminarayan Mandir, Mahavir Nagar, Hirawadi, Bapunagar, Ahmedabad, Gujarat 382345",
   hours:   [["Monday – Sunday","8:30 AM – 10:00 PM"]],
   open: [8.5, 22],
@@ -338,7 +341,9 @@ const SHOP = {
     const a=document.createElement("span"), b=document.createElement("span");
     a.textContent=d; b.textContent=t; $("[data-hours]").append(a,b);
   });
-  const ig=$("[data-ig]"); ig.href="https://instagram.com/"+SHOP.instagram; ig.textContent="@"+SHOP.instagram;
+  const igUrl="https://www.instagram.com/"+SHOP.instagram;
+  const ig=$("[data-ig]"); ig.href=igUrl; ig.textContent="@"+SHOP.instagram;
+  $$("[data-insta]").forEach(a=>{ a.href=igUrl; a.target="_blank"; a.rel="noopener"; });
   $("#yr").textContent=new Date().getFullYear();
 
   // open-now badge (India time)
