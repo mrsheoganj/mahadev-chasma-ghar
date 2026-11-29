@@ -6,6 +6,8 @@
 <title>Mahadev Chasma Ghar | Optician in Hirawadi, Bapunagar, Ahmedabad</title>
 <meta name="description" content="Mahadev Chasma Ghar, optician in Hirawadi, Bapunagar, Ahmedabad. Frames, lenses and repairs. Open daily 8:30 AM to 10 PM. Call 096725 37263.">
 <meta name="theme-color" content="#1558d6">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="apple-touch-icon" href="logo.svg">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Optician","name":"Mahadev Chasma Ghar","telephone":"+919672537263",
 "address":{"@type":"PostalAddress","streetAddress":"Shop No. 4, Vrindavan Complex, Opposite Shilpa Medical, Near Swaminarayan Mandir, Mahavir Nagar, Hirawadi, Bapunagar","addressLocality":"Ahmedabad","addressRegion":"Gujarat","postalCode":"382345","addressCountry":"IN"},
@@ -50,7 +52,7 @@ header.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.86);bac
 header.top.scrolled{border-color:var(--line);box-shadow:0 6px 20px -14px rgba(11,42,91,.4)}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:1.08rem;line-height:1.1}
-.brand .logo{width:38px;height:38px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center}
+.brand .logo{width:40px;height:40px;border-radius:12px;flex:none}
 .brand small{display:block;font:600 .66rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-top:2px}
 nav.links{display:none}
 header.top .btn{min-height:44px;padding:0 18px;font-size:.92rem}
@@ -66,9 +68,9 @@ header.top .btn{min-height:44px;padding:0 18px;font-size:.92rem}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--ink-2)}
 .open .dot{background:var(--ok);animation:pulse 1.8s infinite}
 .open{color:var(--ok);border-color:#bfe5d2!important}
-.art{position:relative;display:grid;place-items:center;min-height:210px}
-.art .blob{position:absolute;width:78%;aspect-ratio:1;border-radius:46% 54% 60% 40%/50% 42% 58% 50%;background:var(--blue-l);animation:morph 12s ease-in-out infinite}
-.art svg.glasses{position:relative;width:min(88%,400px);color:var(--ink);animation:float 5s ease-in-out infinite}
+.art{position:relative;display:grid;place-items:center;height:250px;margin-top:8px;overflow:hidden}
+.art .blob{position:absolute;height:88%;aspect-ratio:1;border-radius:46% 54% 60% 40%/50% 42% 58% 50%;background:var(--blue-l);animation:morph 12s ease-in-out infinite}
+.art svg.glasses{position:relative;width:min(86%,380px);color:var(--ink);animation:float 5s ease-in-out infinite}
 .glasses .shine{stroke:var(--blue);stroke-dasharray:60;stroke-dashoffset:60;animation:draw 3.2s ease-in-out infinite}
 .glasses .lens{fill:rgba(21,88,214,.08)}
 
@@ -144,6 +146,7 @@ footer .wrap{display:flex;flex-direction:column;gap:6px}
   nav.links a:hover{color:var(--blue)}
   .hero{padding:64px 0 90px}
   .hero .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:48px}
+  .art{height:380px}
   .cta{flex-direction:row;flex-wrap:wrap}
   .strip ul{grid-template-columns:repeat(4,1fr)}
   .grid{grid-template-columns:repeat(3,1fr)}
@@ -182,7 +185,7 @@ footer .wrap{display:flex;flex-direction:column;gap:6px}
 <header class="top" id="hdr">
   <div class="wrap">
     <a class="brand" href="#top">
-      <span class="logo"><svg class="ico"><use href="#i-glasses"/></svg></span>
+      <img class="logo" src="logo.svg" alt="" width="40" height="40">
       <span>Mahadev Chasma Ghar<small>Optician · Ahmedabad</small></span>
     </a>
     <nav class="links" aria-label="Main">
@@ -282,7 +285,7 @@ footer .wrap{display:flex;flex-direction:column;gap:6px}
 </main>
 
 <footer>
-  <div class="wrap"><span>© <span id="yr"></span> Mahadev Chasma Ghar, Hirawadi, Ahmedabad</span><span>Prices and stock vary; ask in store.</span></div>
+  <div class="wrap"><span style="display:flex;align-items:center;gap:10px"><img src="logo.svg" alt="" width="28" height="28">© <span id="yr"></span> Mahadev Chasma Ghar, Hirawadi, Ahmedabad</span><span>Prices and stock vary; ask in store.</span></div>
 </footer>
 
 <nav class="bar" aria-label="Quick actions">
